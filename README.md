@@ -12,8 +12,8 @@ I care about the parts that make agents usable: grounding answers in real data, 
 
 ### Tools I use
 
-**AI:** LangChain, LangGraph, RAG, OpenAI APIs, Claude, Azure text embeddings, Chroma, FAISS, MCP
-**Backend and data:** Python, SQL, FastAPI, PostgreSQL, DuckDB, Databricks, Docker
+- **AI:** LangChain, LangGraph, RAG, OpenAI APIs, Claude, Azure text embeddings, Chroma, FAISS, MCP
+- **Backend and data:** Python, SQL, FastAPI, PostgreSQL, DuckDB, Databricks, Docker
 
 ### Certifications
 
